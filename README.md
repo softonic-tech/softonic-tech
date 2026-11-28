@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **November 27, 2026 · 18:03 UTC**
+📅 Last refreshed: **November 28, 2026 · 16:46 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “It takes half your life before you discover life is a do-it-yourself project.”
+> “High thoughts must have high language.”
 >
-> — **Napoleon Hill**
+> — **Aristophanes**
 <!--END_SECTION:quote-->
 
 ---
