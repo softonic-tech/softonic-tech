@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **November 28, 2026 · 16:46 UTC**
+📅 Last refreshed: **November 29, 2026 · 16:52 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “High thoughts must have high language.”
+> “My definition of success is control.”
 >
-> — **Aristophanes**
+> — **Kenneth Branagh**
 <!--END_SECTION:quote-->
 
 ---
