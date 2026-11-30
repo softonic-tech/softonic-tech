@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **November 29, 2026 · 16:52 UTC**
+📅 Last refreshed: **November 30, 2026 · 21:10 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “My definition of success is control.”
+> “One never does wrong by doing right.”
 >
-> — **Kenneth Branagh**
+> — **Norman Vincent Peale**
 <!--END_SECTION:quote-->
 
 ---
