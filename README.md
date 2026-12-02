@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **November 30, 2026 · 21:10 UTC**
+📅 Last refreshed: **December 02, 2026 · 05:39 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “One never does wrong by doing right.”
+> “Absurdity is the ecstasy of intellectualism.”
 >
-> — **Norman Vincent Peale**
+> — **Criss Jami**
 <!--END_SECTION:quote-->
 
 ---
