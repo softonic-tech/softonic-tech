@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 02, 2026 · 05:39 UTC**
+📅 Last refreshed: **December 03, 2026 · 10:05 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “Absurdity is the ecstasy of intellectualism.”
+> “The greatest value of a picture is when it forces us to notice what we never expected to see.”
 >
-> — **Criss Jami**
+> — **John Tukey**
 <!--END_SECTION:quote-->
 
 ---
