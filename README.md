@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 03, 2026 · 10:05 UTC**
+📅 Last refreshed: **December 04, 2026 · 16:51 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “The greatest value of a picture is when it forces us to notice what we never expected to see.”
+> “He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.”
 >
-> — **John Tukey**
+> — **Miguel de Cervantes**
 <!--END_SECTION:quote-->
 
 ---
