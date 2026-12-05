@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 04, 2026 · 16:51 UTC**
+📅 Last refreshed: **December 05, 2026 · 10:28 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.”
+> “From morning till night, we should never rely on a single thing.”
 >
-> — **Miguel de Cervantes**
+> — **Huang Po**
 <!--END_SECTION:quote-->
 
 ---
