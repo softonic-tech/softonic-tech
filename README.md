@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 05, 2026 · 17:00 UTC**
+📅 Last refreshed: **December 06, 2026 · 16:58 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “Make it work, make it right, make it fast.”
+> “A leader leads by example, not by force.”
 >
-> — **Kent Beck**
+> — **Sun Tzu**
 <!--END_SECTION:quote-->
 
 ---
