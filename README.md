@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 06, 2026 · 16:58 UTC**
+📅 Last refreshed: **December 07, 2026 · 21:42 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “A leader leads by example, not by force.”
+> “The salvation of the world lies in the human heart.”
 >
-> — **Sun Tzu**
+> — **Vaclav Havel**
 <!--END_SECTION:quote-->
 
 ---
