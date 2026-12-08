@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 07, 2026 · 21:42 UTC**
+📅 Last refreshed: **December 08, 2026 · 20:13 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “The salvation of the world lies in the human heart.”
+> “Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.”
 >
-> — **Vaclav Havel**
+> — **Earl Nightingale**
 <!--END_SECTION:quote-->
 
 ---
