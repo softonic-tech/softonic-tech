@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 08, 2026 · 20:13 UTC**
+📅 Last refreshed: **December 09, 2026 · 23:20 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.”
+> “Code is like humor. When you have to explain it, it's bad.”
 >
-> — **Earl Nightingale**
+> — **Cory House**
 <!--END_SECTION:quote-->
 
 ---
