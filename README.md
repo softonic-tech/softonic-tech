@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 09, 2026 · 23:20 UTC**
+📅 Last refreshed: **December 11, 2026 · 01:23 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “Code is like humor. When you have to explain it, it's bad.”
+> “Nothing is really work unless you would rather be doing something else.”
 >
-> — **Cory House**
+> — **James Matthew Barrie**
 <!--END_SECTION:quote-->
 
 ---
