@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 11, 2026 · 01:23 UTC**
+📅 Last refreshed: **December 12, 2026 · 01:22 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “Nothing is really work unless you would rather be doing something else.”
+> “If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.”
 >
-> — **James Matthew Barrie**
+> — **Andrew Carnegie**
 <!--END_SECTION:quote-->
 
 ---
