@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 12, 2026 · 23:56 UTC**
+📅 Last refreshed: **December 13, 2026 · 23:41 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes.”
+> “To become what you are not, behave as you do not.”
 >
-> — **Andrew Carnegie**
+> — **T.S. Eliot**
 <!--END_SECTION:quote-->
 
 ---
