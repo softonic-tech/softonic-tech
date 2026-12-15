@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 13, 2026 · 23:41 UTC**
+📅 Last refreshed: **December 15, 2026 · 04:54 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “To become what you are not, behave as you do not.”
+> “You are not only responsible for what you say, but also for what you do not say.”
 >
-> — **T.S. Eliot**
+> — **Martin Luther**
 <!--END_SECTION:quote-->
 
 ---
