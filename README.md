@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 15, 2026 · 04:54 UTC**
+📅 Last refreshed: **December 16, 2026 · 03:38 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “You are not only responsible for what you say, but also for what you do not say.”
+> “A dream you dream alone is only a dream. A dream you dream together is reality.”
 >
-> — **Martin Luther**
+> — **Yoko Ono**
 <!--END_SECTION:quote-->
 
 ---
