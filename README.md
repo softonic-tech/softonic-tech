@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 16, 2026 · 18:49 UTC**
+📅 Last refreshed: **December 17, 2026 · 14:59 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “A dream you dream alone is only a dream. A dream you dream together is reality.”
+> “Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy.”
 >
-> — **Yoko Ono**
+> — **Robert Kiyosaki**
 <!--END_SECTION:quote-->
 
 ---
