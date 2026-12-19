@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 18, 2026 · 14:51 UTC**
+📅 Last refreshed: **December 19, 2026 · 13:59 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “Start the day with love, spend the day with love, fill the day with love and end the day with love.”
+> “Others have seen what is and asked why. I have seen what could be and asked why not”
 >
-> — **Sathya Sai Baba**
+> — **Pablo Picasso**
 <!--END_SECTION:quote-->
 
 ---
