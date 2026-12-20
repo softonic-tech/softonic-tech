@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 19, 2026 · 13:59 UTC**
+📅 Last refreshed: **December 20, 2026 · 14:18 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “Others have seen what is and asked why. I have seen what could be and asked why not”
+> “Health is the greatest of all possessions.”
 >
-> — **Pablo Picasso**
+> — **Jonathan Swift**
 <!--END_SECTION:quote-->
 
 ---
