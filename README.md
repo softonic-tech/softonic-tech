@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 21, 2026 · 17:48 UTC**
+📅 Last refreshed: **December 22, 2026 · 15:44 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop.”
+> “Facts are the enemy of truth.”
 >
-> — **Mother Teresa**
+> — **Miguel de Cervantes**
 <!--END_SECTION:quote-->
 
 ---
