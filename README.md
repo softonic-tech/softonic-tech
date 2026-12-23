@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 22, 2026 · 15:44 UTC**
+📅 Last refreshed: **December 23, 2026 · 15:41 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “Facts are the enemy of truth.”
+> “You are not only responsible for what you say, but also for what you do not say.”
 >
-> — **Miguel de Cervantes**
+> — **Martin Luther**
 <!--END_SECTION:quote-->
 
 ---
