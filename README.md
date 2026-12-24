@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 23, 2026 · 15:41 UTC**
+📅 Last refreshed: **December 24, 2026 · 15:36 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “You are not only responsible for what you say, but also for what you do not say.”
+> “In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists.”
 >
-> — **Martin Luther**
+> — **Eric Hoffer**
 <!--END_SECTION:quote-->
 
 ---
