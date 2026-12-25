@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 24, 2026 · 15:36 UTC**
+📅 Last refreshed: **December 25, 2026 · 15:37 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists.”
+> “Change is hardest at the beginning, messiest in the middle and best at the end.”
 >
-> — **Eric Hoffer**
+> — **Robin Sharma**
 <!--END_SECTION:quote-->
 
 ---
