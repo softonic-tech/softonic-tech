@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 26, 2026 · 14:49 UTC**
+📅 Last refreshed: **December 27, 2026 · 15:15 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “Preoccupied with a single leaf you won't see the tree.”
+> “It's your life-but only if you make it so.”
 >
-> — **Unknown**
+> — **Eleanor Roosevelt**
 <!--END_SECTION:quote-->
 
 ---
