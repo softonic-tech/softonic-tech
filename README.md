@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 27, 2026 · 15:15 UTC**
+📅 Last refreshed: **December 28, 2026 · 18:52 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “It's your life-but only if you make it so.”
+> “It is the power of thought that gives man power over nature.”
 >
-> — **Eleanor Roosevelt**
+> — **Hans Christian Andersen**
 <!--END_SECTION:quote-->
 
 ---
