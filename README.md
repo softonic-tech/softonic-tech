@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 29, 2026 · 16:24 UTC**
+📅 Last refreshed: **December 30, 2026 · 15:57 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “The difference between winning and losing is most often not quitting.”
+> “Failure is feedback. Learn from it and move on.”
 >
-> — **Walt Disney**
+> — **Jack Butcher**
 <!--END_SECTION:quote-->
 
 ---
