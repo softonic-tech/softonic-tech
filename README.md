@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 30, 2026 · 15:57 UTC**
+📅 Last refreshed: **December 31, 2026 · 16:14 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “Failure is feedback. Learn from it and move on.”
+> “If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.”
 >
-> — **Jack Butcher**
+> — **Unknown**
 <!--END_SECTION:quote-->
 
 ---
