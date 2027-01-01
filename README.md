@@ -30,7 +30,7 @@ I design and ship **automation systems** and **web products** — from scraping 
 - 🚀 Always learning, always shipping
 
 <!--START_SECTION:updated-->
-📅 Last refreshed: **December 31, 2026 · 16:14 UTC**
+📅 Last refreshed: **January 01, 2027 · 16:32 UTC**
 <!--END_SECTION:updated-->
 
 ---
@@ -38,9 +38,9 @@ I design and ship **automation systems** and **web products** — from scraping 
 ## Daily spark
 
 <!--START_SECTION:quote-->
-> “If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.”
+> “Most people achieved their greatest success one step beyond what looked like their greatest failure.”
 >
-> — **Unknown**
+> — **Brian Tracy**
 <!--END_SECTION:quote-->
 
 ---
